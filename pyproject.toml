@@ -1,0 +1,19 @@
+[project]
+name = "apple-tv-cli"
+version = "0.1.0"
+description = "Inspect a local macOS Apple TV library from the command line."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Roger Dubar", email = "rdubar@gmail.com" }
+]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+atv = "apple_tv_cli.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"
+
